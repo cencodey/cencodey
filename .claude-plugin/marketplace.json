@@ -1,0 +1,12 @@
+{
+  "name": "cencodey",
+  "owner": { "name": "cencodey" },
+  "metadata": { "description": "Mula guna Claude dengan betul: Obsidian, konteks dari ChatGPT/Gemini, jenama, operasi, video. Start using Claude properly." },
+  "plugins": [
+    {
+      "name": "cencodey",
+      "source": "./plugin",
+      "description": "Guided first setup for new Claude users: Obsidian knowledge base, context from ChatGPT or Gemini, brand file, operations interview, optional video editing setup."
+    }
+  ]
+}
