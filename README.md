@@ -33,7 +33,7 @@ Tiada apa dipasang tanpa "ya" daripada awak. Claude tak akan taip kata laluan aw
 Buka Terminal (Mac) atau Git Bash (Windows) dan jalankan dua arahan ini, satu demi satu:
 
 ```bash
-claude plugin marketplace add ozubaidi/cencodey
+claude plugin marketplace add cencodey/cencodey
 ```
 
 ```bash
@@ -102,7 +102,7 @@ Nothing is installed without your yes. Claude never types your passwords.
 In Terminal (Mac) or Git Bash (Windows), run these two commands one at a time:
 
 ```bash
-claude plugin marketplace add ozubaidi/cencodey
+claude plugin marketplace add cencodey/cencodey
 ```
 
 ```bash

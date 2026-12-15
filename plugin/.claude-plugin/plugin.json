@@ -3,6 +3,6 @@
   "version": "0.1.0",
   "description": "Guided first setup for new Claude users: Obsidian knowledge base, context from ChatGPT or Gemini, brand file, operations interview, optional video editing setup.",
   "author": { "name": "cencodey" },
-  "homepage": "https://github.com/ozubaidi/cencodey",
+  "homepage": "https://github.com/cencodey/cencodey",
   "license": "MIT"
 }
