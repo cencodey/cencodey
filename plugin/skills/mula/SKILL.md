@@ -90,6 +90,15 @@ Ask if they are ready. They can stop at any step and continue later by saying "s
      ```
      plus `Home.md` at the top with one line per folder (what goes in it) and the date it was made.
 4. Tell them how to open it: Obsidian, "Open folder as vault", pick that folder. Wait for "dah".
+5. Offer Obsidian's own skills for Claude (optional). Explain in one or two lines: it is the official, free
+   plugin from the Obsidian team, made of instructions only (no background programs). It teaches Claude to write
+   notes in Obsidian's exact format (links, callouts, properties, tables, Canvas boards). Ask for a yes, then:
+   - Claude Code: `claude plugin marketplace add obsidianmd/obsidian-skills`, then
+     `claude plugin install obsidian@obsidian-skills`. It loads after Claude Code is closed and opened again;
+     tell them they can do that at the end, then carry on.
+   - claude.ai chat (no shell): give them the Claude plugin directory link from
+     https://github.com/obsidianmd/obsidian-skills and let them add it themselves.
+   If they say no, carry on; nothing below needs it.
 
 ## Step 3: Bring context from ChatGPT or Gemini
 
@@ -168,7 +177,8 @@ Based on Step 4, offer the matching branch (one at a time, they choose the order
 ## Step 8: Hand over
 
 Finish with a short summary:
-- What was installed, and the vault path.
+- What was installed, and the vault path. If the Obsidian plugin was installed in Step 2, remind them to close
+  and reopen Claude Code once so it loads.
 - Each file you made or changed (full path).
 - What was skipped and why.
 - 3 example things they can say next time, matched to their focus. For example:

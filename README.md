@@ -6,7 +6,9 @@ supaya Claude kenal awak dari hari pertama.
 ## Apa yang dia buat
 
 1. **Pasang Obsidian** (percuma) dan sediakan "vault", iaitu folder nota tempat Claude simpan apa yang dia
-   belajar tentang awak.
+   belajar tentang awak. Pilihan: pasang juga plugin rasmi Obsidian untuk Claude
+   ([obsidian-skills](https://github.com/obsidianmd/obsidian-skills), percuma, dari pasukan Obsidian) supaya
+   nota ditulis ikut format Obsidian yang betul.
 2. **Bawa konteks dari ChatGPT atau Gemini.** Claude bagi satu prompt untuk awak tampal dalam ChatGPT/Gemini.
    Awak semak jawapan dia, buang yang peribadi, tampal balik, dan Claude simpan.
 3. **Kenal-kenal:** kerja awak, bahasa, gaya jawapan, dan bidang yang awak nak Claude fokus.
@@ -20,7 +22,8 @@ supaya Claude kenal awak dari hari pertama.
      [khai-editor](https://github.com/enquirykhai-blip/khai-editor) (percuma, oleh pencipta lain).
 
 Lepas setup, taip `/cencodey:semak` bila-bila masa untuk semak vault: link yang rosak dan nota yang tiada
-link masuk. Ia hanya membaca; tiada fail diubah tanpa "ya" awak.
+link masuk. Ia hanya membaca; tiada fail diubah tanpa "ya" awak. Kalau command line Obsidian dihidupkan
+(Settings > General > Advanced), semakan guna arahan Obsidian sendiri; kalau tidak, ia tetap jalan tanpa setup.
 
 Tiada apa dipasang tanpa "ya" daripada awak. Claude tak akan taip kata laluan awak.
 
@@ -82,6 +85,9 @@ so Claude knows you from day one.
 ## What it does
 
 1. **Installs Obsidian** (free) and sets up a vault: a notes folder where Claude keeps what it learns about you.
+   Optional: also adds Obsidian's official plugin for Claude
+   ([obsidian-skills](https://github.com/obsidianmd/obsidian-skills), free, by the Obsidian team) so notes follow
+   Obsidian's exact format.
 2. **Brings context from ChatGPT or Gemini.** Claude gives you a prompt to paste there. You check the answer,
    remove anything private, paste it back, and Claude saves it.
 3. **Gets to know you:** your work, language, answer style and the areas you want help with most.
@@ -94,7 +100,8 @@ so Claude knows you from day one.
      [khai-editor](https://github.com/enquirykhai-blip/khai-editor) (free, by another creator).
 
 After setup, type `/cencodey:semak` any time to check your vault for broken links and notes nothing links to.
-It only reads; nothing changes without your yes.
+It only reads; nothing changes without your yes. If Obsidian's command line is switched on (Settings > General >
+Advanced), it uses Obsidian's own commands; if not, it still works with no setup.
 
 Nothing is installed without your yes. Claude never types your passwords.
 
