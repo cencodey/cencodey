@@ -175,3 +175,4 @@ Finish with a short summary:
   "Baca vault saya dan buat SOP untuk proses <X>", "Tukar nota proses <X> jadi carta alir",
   "Buat slide 10 muka untuk taklimat <X> guna jenama saya".
 - Remind them: to continue or redo a step later, say "sambung setup" or type `/cencodey:mula`.
+- Tell them that once the vault has grown, `/cencodey:semak` checks it for broken links and forgotten notes.

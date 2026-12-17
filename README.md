@@ -19,6 +19,9 @@ supaya Claude kenal awak dari hari pertama.
    - **Video:** penerangan ringkas tentang ffmpeg, Whisper dan Three.js, dan pilihan untuk pasang skill
      [khai-editor](https://github.com/enquirykhai-blip/khai-editor) (percuma, oleh pencipta lain).
 
+Lepas setup, taip `/cencodey:semak` bila-bila masa untuk semak vault: link yang rosak dan nota yang tiada
+link masuk. Ia hanya membaca; tiada fail diubah tanpa "ya" awak.
+
 Tiada apa dipasang tanpa "ya" daripada awak. Claude tak akan taip kata laluan awak.
 
 ## Apa yang awak perlu
@@ -66,6 +69,8 @@ contact dan sejarah kerja awak. Sebelum tampal jawapan dari ChatGPT/Gemini, buan
 ## Lesen
 
 MIT. Lihat [LICENSE](LICENSE). khai-editor dan claude-shorts ialah projek berasingan dengan lesen MIT masing-masing.
+Idea `/cencodey:semak` datang dari `wiki-lint` dalam [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian)
+oleh Agrici Daniel (MIT); kod ditulis berasingan.
 
 ---
 
@@ -87,6 +92,9 @@ so Claude knows you from day one.
      turn into process flows, written SOPs (Word or PDF) or PowerPoint decks.
    - **Video:** a short intro to ffmpeg, Whisper and Three.js, and the option to install
      [khai-editor](https://github.com/enquirykhai-blip/khai-editor) (free, by another creator).
+
+After setup, type `/cencodey:semak` any time to check your vault for broken links and notes nothing links to.
+It only reads; nothing changes without your yes.
 
 Nothing is installed without your yes. Claude never types your passwords.
 
@@ -129,3 +137,5 @@ details and work history. Remove anything sensitive before pasting text from Cha
 ## Licence
 
 MIT, see [LICENSE](LICENSE). khai-editor and claude-shorts are separate projects under their own MIT licences.
+The `/cencodey:semak` idea comes from `wiki-lint` in [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian)
+by Agrici Daniel (MIT); the code is written separately.
